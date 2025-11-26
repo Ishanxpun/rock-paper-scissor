@@ -1,2 +1,2 @@
 # rock-paper-scissor
-way too ezzzzz
+let's goo
